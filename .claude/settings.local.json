@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__deepwiki__ask_question",
+      "WebFetch(domain:github.com)",
+      "mcp__MiniMax__web_search",
+      "WebFetch(domain:api.github.com)",
+      "PowerShell(Out-File:*)",
+      "PowerShell(cd \"E:/作业文件/电子实验报告/实验1：基本操作规范/handright_files\"; $url = \"https://www.fontke.com/font/12964484/download/\"; $response = Invoke-WebRequest -Uri $url -UseBasicParsing -MaximumRedirection 10 -ErrorAction SilentlyContinue; if \\($response.Headers.Location\\) { Write-Host \"Redirect to: $\\($response.Headers.Location\\)\" } else { Write-Host \"Status: $\\($response.StatusCode\\)\"; Write-Host \"Content length: $\\($response.Content.Length\\)\" })",
+      "mcp__MiniMax__understand_image"
+    ]
+  }
+}
